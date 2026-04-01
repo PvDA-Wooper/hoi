@@ -1,6 +1,5 @@
 p{
     color: black;
-    text-decoration: underline;
 }
 
 h1{
@@ -36,3 +35,6 @@ body{
     scale: 150%;
 }
 
+.haii{
+    color: red;
+}
