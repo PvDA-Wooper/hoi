@@ -9,7 +9,7 @@ h1{
 
 h1:hover{
     color: black;
-    padding: 5rem;
+    padding: 2rem;
 }
 
 img{
@@ -24,3 +24,15 @@ body{
 body{
     scale: 70%;
 }
+
+.gulp{
+    border-radius: 20%;
+    border:red solid 20px;
+    margin-right: 57.57rem;
+    scale: 100%;
+}
+
+.gulp:hover{
+    scale: 150%;
+}
+
